@@ -1375,7 +1375,7 @@ fn prop_to_doc(
                     format!(" - **{}**: [`{pretty_ty}`]", quote!(#name))
                 } else {
                     format!(
-                        " - **{}**: [`impl Into<{pretty_ty}>`]({pretty_ty})",
+                        " - **{}**: `impl Into<{pretty_ty}>`",
                         quote!(#name),
                     )
                 },
